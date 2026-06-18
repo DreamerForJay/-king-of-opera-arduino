@@ -12,10 +12,11 @@ NCUE「1142 微處理機技術」課程期末專案。
 | `v2/` | UI 優化版：開場倒數、存活人數/縮圈倒數 HUD、結算畫面皇冠裝飾、整體配色 |
 | `v3/` | 在 v2 基礎上加入 READY CHECK：開局前讓玩家自行決定要不要參賽，支援 2~4 人彈性入場 |
 | `v4/` | 在 v3 基礎上加入可選遊戲模式（Classic / Bull Mode）與公牛 NPC：鎖定最近玩家、閃爍預告後衝刺，碰到即淘汰 |
+| `v5/` | 在 v4 基礎上加入第三種模式 Spotlight：場上的聚光燈搶到 +1 分並立刻換新位置，玩家出界改成傳送回場內、不淘汰，時間到分數最高者勝 |
 
 各版本中 `masterX/` 是燒錄到 Master 板的程式，`slaveX/` 是燒錄到 3 片 Slave 板的程式（同一份檔案，差異只在 `#define SLAVE_ADDRESS`/`SCREEN_ID` 改成 1/2/3）。
 
-> 注意：`original`/`v2`/`v3` 在 `main` 分支上；`v4` 起的每個版本都各自開一個獨立 branch（不 merge 回 main），這個 branch 是 `v4`。
+> 注意：`original`/`v2`/`v3` 在 `main` 分支上；`v4` 起的每個版本都各自開一個獨立 branch（不 merge 回 main）。這個 branch 是 `v5-spotlight-mode`，從 `v4` 分支接出去。
 
 ## 快速開始
 
